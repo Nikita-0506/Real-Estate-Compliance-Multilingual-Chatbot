@@ -1,0 +1,121 @@
+🏗 Test Sample Projects 
+
+1️. Borivali Residential Building:
+
+Project Name: Gokul Heights – Borivali East
+
+Project Description:
+A 6-storey RCC residential apartment with 12 flats, located in Borivali East near Western Express Highway. Includes lift, STP connection, fire safety system, and stilt parking. Total plot area 600 sq.m. Redevelopment project under DCPR 2034.
+
+
+2️. Andheri Commercial Office Tower
+
+Project Name:
+Skyline Corporate Hub – Andheri MIDC
+
+Project Description:
+10-floor commercial office building near Andheri SEEPZ. Fire evacuation corridors, high-rise NBC compliance required. Includes basement parking and mechanical ventilation. Water & Sewage NOC from MIDC required.
+
+
+3️. Navi Mumbai Row Houses
+
+Project Name:
+Palm Greens Villas – Kharghar
+
+Project Description:
+Row house cluster of 8 duplex units near Kharghar Hills. Consideration for slope stability, stormwater drainage (CIDCO approvals), rooftop solar provision, and rainwater harvesting.
+
+4️. Dharavi Redevelopment Housing
+
+Project Name:
+Redevelopment Cluster – Dharavi Sector 5
+
+Project Description:
+Affordable G+7 rehabilitation housing for slum redevelopment under SRA norms. Requires DCPR 2034 Reg 33, additional TDR allocation, fire approval, sewage and SWD NOC.
+
+
+5️. Thane Mixed-Use Tower
+
+Project Name:
+Purple Nexus – Thane Ghodbunder Road
+
+Project Description:
+14-storey mixed-use building with retail on lower floors and 24 residential units above. Basement parking, STP, WPC & Tree NOC required. Follow fire and NBC high-rise guidelines.
+
+
+6️. Worli Sea-Facing Luxury Tower
+
+Project Name:
+Oceana Elite Residences – Worli
+
+Project Description:
+Premium high-rise residential tower 25 floors with podium parking, dual lifts, glass facade, fire escape staircase, seawind-corrosion proof materials, and MoEF CRZ clearance required.
+
+7️. Jogeshwari Affordable Housing
+
+Project Name:
+Harmony Homes – Jogeshwari West
+
+Project Description:
+G+12 residential structure with 1BHK units under PMAY. Mandatory structural stability certification, fire compliance, & DCPR 20% amenity allocation.
+
+8️. Goregaon IT Park Extension
+
+Project Name:
+TechPark Phase-2 – Goregaon East
+
+Project Description:
+Extension to existing IT office campus. HVAC systems, server room fire suppression, waste e-management approval required. BMC Building Proposal portal integration.
+
+🔥 Bonus Small Plot 
+
+Project Name:
+Shiv Niwas 
+
+Project Description:
+Kandivali	G+3 RCC home construction for single family with terrace waterproofing
+
+
+Project Name:
+Silver Nest
+
+Project Description: 
+Mulund West	4-storey rental apartments requiring drainage NOC & fire compliance
+
+✅  SIMPLE QUERIES (Direct, Single-Rule Questions)
+
+1. What is the full meaning of FSI in DCPR-2034?
+
+2.What is the minimum road width required for a building in a residential zone?
+
+3. What is the marginal open space requirement for a building up to 24m height?
+
+4. What is the definition of a Natural Area (NA) in the DP-2034?
+
+5. What documents are required for applying for a Commencement Certificate?
+
+
+✅  MEDIUM QUERIES (Multi-Step, Rule + Condition)
+
+1. How is FSI calculated for a residential plot and what parts are exempt from FSI as per DCPR-2034?
+
+2. Explain the rules for Inclusive Housing under DCPR-2034.
+
+3. What are the open space requirements and parking requirements for a commercial building?
+
+4. What is the procedure to develop land under a reservation (amenity plot) as per DP-2034?
+
+5. What are the height restriction rules near an aerodrome?
+
+
+✅  COMPLEX QUERIES (Cross-Regulation, Multiple Conditions, Interpretation)
+
+1. How can TDR be generated and utilized from a reserved plot in the suburbs according to DCPR-2034? Explain eligibility, generation formula, and utilisation limits.
+
+2. Explain the redevelopment rules for cessed buildings vs. non-cessed dilapidated buildings under Reg 33.
+
+3. What is the complete procedure and FSI calculation for Slum Redevelopment under DCPR 33(10)?
+
+4. How does DP-2034 handle modifications in reservations due to Draftsman Errors? What powers does the Commissioner have?
+
+5. Explain the Special Safety Control Regulations added through the 2024 modification and how they apply to vulnerable buildings.

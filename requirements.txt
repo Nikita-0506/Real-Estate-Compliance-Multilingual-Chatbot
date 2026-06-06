@@ -1,0 +1,64 @@
+# ===============================
+# Core Web Framework
+# ===============================
+
+streamlit>=1.31.0                # UI framework for the compliance assistant
+streamlit-mic-recorder>=0.0.8    # Mic audio input for Streamlit
+python-dotenv>=1.0.1             # Loads environment variables securely
+
+# ===============================
+# AI & RAG (Azure + LangChain)
+# ===============================
+anthropic>=0.55.0                # Anthropic Claude API client
+langchain-community>=0.2.0       # PDF loaders + vector search tools
+langchain-core>=0.2.0            # Core LangChain utilities
+langchain-text-splitters>=0.2.0  # Splitting PDFs into chunks for embeddings
+sentence-transformers>=2.5.0     # Embedding model for vector search
+chromadb>=0.5.0                  # Vector database storage
+
+# ===============================
+# Google Drive Integration
+# ===============================
+google-api-python-client>=2.111.0
+google-auth>=2.25.0
+google-auth-oauthlib>=1.2.0      # Secure OAuth authentication for uploads
+
+# ===============================
+# Communication & Email
+# ===============================
+
+yagmail>=0.15.293                # Gmail sending automation
+
+# ===============================
+# Document Handling & PDF Tools
+# ===============================
+
+PyPDF2>=3.0.0                    # PDF text extraction support
+reportlab>=4.1.0                 # Generating project & checklist PDFs
+
+# ===============================
+# Charts & Data Visualization
+# ===============================
+
+pandas>=2.1.0                    # Data handling for dashboard
+plotly>=5.18.0                   # Interactive charts
+
+# ===============================
+# Audio Input & Voice Recognition
+# ===============================
+
+pydub>=0.25.1                    # Audio conversion from mic widget
+SpeechRecognition>=3.10.0        # Speech-to-text processing
+streamlit-mic-recorder>=0.0.6    # Microphone input UI component
+
+# ===============================
+#  Language Detection
+# ===============================
+
+langdetect>=1.0.9                # Detect Hindi/Marathi/English user queries
+
+# ===============================
+# Language Detection System Utilities
+# ===============================
+
+uuid>=1.30                       # Unique project IDs
